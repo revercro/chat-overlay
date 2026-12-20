@@ -1,4 +1,4 @@
-@import url("./base-common.css");
+@import url("https://revercro.github.io/chat-overlay/css/base-common.css");
 
 .chat_line,
 .chat-item,
@@ -24,15 +24,21 @@ div[class*="live_chatting_message_container"]::before {
   transform: translateY(-50%) !important;
   width: 22px !important;
   height: 22px !important;
-  background: url("https://<아이디>.github.io/chat-overlay/assets/icon-candle.png") no-repeat center / contain !important;
+  background: url("https://revercro.github.io/chat-overlay/assets/icon-candle.png") no-repeat center / contain !important;
 }
 
-.name, .nickname, .user_name, [class*="nick"] {
+.name,
+.nickname,
+.user_name,
+[class*="nick"] {
   color: #f2cf9e !important;
   text-shadow: 0 0 8px rgba(0, 0, 0, 0.92) !important;
 }
 
-.message, .chat_text, .text, [class*="message_text"] {
+.message,
+.chat_text,
+.text,
+[class*="message_text"] {
   color: #f7efe2 !important;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95) !important;
 }
