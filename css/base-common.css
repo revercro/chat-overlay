@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&display=swap');
+
+html, body {
+  background: transparent !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  font-family: 'Noto Sans KR', sans-serif !important;
+}
+
+#log,
+.chat_box,
+.chat-container,
+[class*="chat_list"] {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.chat_line,
+.chat-item,
+.message_box,
+[class*="chat_item"],
+[class*="message_container"],
+div[class*="live_chatting_message_container"] {
+  position: relative !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  margin: 0 0 12px 0 !important;
+  padding: 12px 18px 12px 52px !important;
+  border-radius: 10px !important;
+}
+
+.name,
+.nickname,
+.user_name,
+[class*="nick"] {
+  font-size: 19px !important;
+  font-weight: 700 !important;
+  margin-right: 8px !important;
+}
+
+.message,
+.chat_text,
+.text,
+[class*="message_text"] {
+  font-size: 22px !important;
+  line-height: 1.5 !important;
+  word-break: break-word !important;
+}

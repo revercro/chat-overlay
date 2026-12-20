@@ -1,0 +1,38 @@
+@import url("./base-common.css");
+
+.chat_line,
+.chat-item,
+.message_box,
+[class*="chat_item"],
+[class*="message_container"],
+div[class*="live_chatting_message_container"] {
+  background: rgba(54, 34, 22, 0.78) !important;
+  border: 1px solid rgba(226, 178, 118, 0.48) !important;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.55) !important;
+}
+
+.chat_line::before,
+.chat-item::before,
+.message_box::before,
+[class*="chat_item"]::before,
+[class*="message_container"]::before,
+div[class*="live_chatting_message_container"]::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 14px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 22px !important;
+  height: 22px !important;
+  background: url("https://<아이디>.github.io/chat-overlay/assets/icon-candle.png") no-repeat center / contain !important;
+}
+
+.name, .nickname, .user_name, [class*="nick"] {
+  color: #f2cf9e !important;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.92) !important;
+}
+
+.message, .chat_text, .text, [class*="message_text"] {
+  color: #f7efe2 !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95) !important;
+}
