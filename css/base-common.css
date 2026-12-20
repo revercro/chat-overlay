@@ -49,3 +49,12 @@ div[class*="live_chatting_message_container"] {
   line-height: 1.5 !important;
   word-break: break-word !important;
 }
+
+img[class*="badge"],
+img[class*="emote"],
+img[class*="emoji"],
+.badge,
+.emote {
+  display: inline-block !important;
+  vertical-align: middle !important;
+}
